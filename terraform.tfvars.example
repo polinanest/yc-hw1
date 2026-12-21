@@ -1,0 +1,2 @@
+folder_id    = "YOUR_FOLDER_ID"
+trusted_cidr = "YOUR_PUBLIC_IP/32"
